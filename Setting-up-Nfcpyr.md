@@ -1,8 +1,3 @@
-Setting up Nfcpyr
-------------
-
-**Set up a reader**
-
   * Download or copy the contents of the /python/nfcpyr folder to the raspberry
   * Copy nfcpyr.config.json and nfcpyr.users.json from 'data_examples' to 'data'
   * Edit the json files (see examples below)
